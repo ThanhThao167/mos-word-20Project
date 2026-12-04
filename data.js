@@ -1,4 +1,4 @@
-// Dữ liệu 20 project MOS Word 2016.
+// Dữ liệu 20 project MOS Word 2019.
 // Mỗi task: t = đề bài, g1 = gợi ý mức 1 (tìm ở đâu), g2 = gợi ý mức 2 (các bước).
 // files = tệp tài nguyên kèm theo trong zip (thư mục Doc/ hoặc Pictures/).
 const PROJECTS = [
